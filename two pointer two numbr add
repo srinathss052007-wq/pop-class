@@ -1,0 +1,18 @@
+int arr[]={1,2,3,4,5};
+	    int tar=7;
+	    int l=0;
+	    int r=arr.length-1;
+	    while(l<r){
+	        int sum=arr[l]+arr[r];
+	        if(sum==tar){
+	            System.out.println(arr[l]+""+arr[r]);
+	             l++;
+	             r--;
+	        }
+	        else if(sum<tar){
+	            l++;
+	        }
+	        else{
+	            r--;
+	        }
+	    }
