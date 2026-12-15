@@ -1,0 +1,21 @@
+import java.util.*;
+public class main{
+    public static void main(String[] args){
+        Scanner sc =new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        int s=0;
+        for(int f =1;f<n;f++){
+            if(arr[s]!=arr[f]){
+            s++;
+            arr[s]=arr[f];
+        }}
+    for(int i=0;i<=s;i++){
+    System.out.println(arr[i]+"");
+    }
+}}
+        
+       
