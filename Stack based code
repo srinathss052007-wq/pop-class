@@ -1,0 +1,52 @@
+import java.util.*;
+class Stack{
+  int size;
+  int top;
+  int arr[];
+  Stack(int size){
+  this.size=size;
+  this.top=-1;
+  this.arr=new int[size];
+}
+boolean isEmpty(){
+  return top==-1;
+}
+boolean isFull(){
+  return top ==size-1;
+}
+void push(int n){
+  if(isFull()){
+    System.out.print("Overflow");
+  }
+  else{
+    arr[++top]=n;
+    System.out.print("Pushed ");
+  }
+}
+void pop(){
+  if(isEmpty()){
+    System.out.println("Underflow");
+  }
+  else{
+    System.out.print(arr[top--]);
+  }
+}
+}
+public class Main{
+  public static void main(String[] args){
+    Scanner sc=new Scanner(System.in);
+    int size=sc.nextInt();
+    int o=sc.nextInt();
+    Stack s=new Stack(size);
+    for(int i=1;i<=o;i++){
+      String str=sc.next();
+      if(str.equals("push")){
+        int num=sc.nextInt();
+        s.push(num);
+      }
+      else if(str.equals("pop")){
+        s.pop();
+      }
+    }
+  }
+}
